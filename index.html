@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScienceDevice - Твой проводник в мир науки</title>
+    <!-- Подключаем шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+    <!-- Подключаем наш CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="logo">Science<span>Device</span></a>
+            <ul class="nav__list">
+                <li><a href="#students">Ученикам</a></li>
+                <li><a href="#universities">Студентам</a></li>
+                <li><a href="#professionals">Руководителям</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Герой-секция с крупным заголовком и кнопками -->
+        <section class="hero">
+            <div class="hero__content">
+                <h1>Точность, которой можно доверять</h1>
+                <p>Анализатор [Название] — это портативное решение для экспертных химико-экологических исследований, соответствующее требованиям стандартов [ГОСТ/ISO XXX].</p>
+                <div class="hero__buttons">
+                    <a href="#students" class="btn btn--primary">Для образовательных учереждений</a>
+                    <a href="#universities" class="btn btn--secondary">Для вывсших учебных заведений</a>
+                    <a href="#professionals" class="btn btn--accent">Для научных исселедований</a>
+                    <a href="#specs1" class="btn btn--primary">Технические характеристики</a>
+                    <a href="#research" class="btn btn--outline">Применение в исследованиях</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section class="hero">
+            <div class="hero__content">
+                <h1>Точность, которой можно доверять</h1>
+                <p>Анализатор [Название] — это портативное решение для экспертных химико-экологических исследований, соответствующее требованиям стандартов [ГОСТ/ISO XXX].</p>
+                <div class="hero__buttons">
+                    <a href="#specs" class="btn btn--primary">Технические характеристики</a>
+                    <a href="#research" class="btn btn--outline">Применение в исследованиях</a>
+                </div>
+            </div>
+            Фоном лучше сделать не абстрактное фото, а стилизованное изображение прибора в лаборатории или график данных
+        </section> -->
+
+        <!-- Секция для школьников и учеников колледжей -->
+        <!-- <section id="students" class="audience-section section--students">
+            <div class="container">
+                <h2>Скучные опыты в учебнике? Попробуй настоящую науку!</h2>
+                <div class="content-wrapper">
+                    <div class="text-content">
+                        <h3>Представь, что ты детектив, который ищет следы веществ. Наш аппарат — твой супер-прибор. Проверь кислотность газировки, узнай, чистая ли вода в фонтанчике, или поставь настоящий эксперимент для проекта.</h3>
+                        <p> </p>
+                        <p>-Научиться создавать и оптимизировать хроматографические методы</p>
+                        <p>-Попробовать себя в роли разработчика методик</p>
+                        <p>-Освоить современное программное обеспечение</p>
+                        <p>-Обучиться пользовательским операциям по техническому обслуживанию прибора</p>
+                        <p> </p>
+                        <ul>
+                            <li>Просто и понятно</li>
+                            <li>Безопасно</li>
+                            <li>Поддержка проектов</li>
+                        </ul>
+                    </div>
+                    <div class="image-content">
+                        <img src="images/student.jpg" alt="Школьник проводит эксперимент с аппаратом">
+                    </div>
+                </div>
+            </div>
+        </section> -->
+        <section id="students" class="audience-section section--students">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Учебные заведения</span>
+                    <h2>Современное лабораторное оборудование для школьных исследовательских проектов</h2>
+                    <p>Познакомьте учащихся с современными методами анализа на профессиональном, но доступном оборудовании</p>
+                </div>
+                <div class="content-wrapper">
+                    <div class="text-content">
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="feature-icon">🎓</div>
+                                    <div class="feature-text">
+                                        <h4>Соответствие ФГОС</h4>
+                                        <p>Оборудование позволяет выполнять практические работы в соответствии с требованиями образовательных стандартов</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon">🔬</div>
+                                        <div class="feature-text">
+                                            <h4>Проектная деятельность</h4>
+                                            <p>Идеально подходит для выполнения индивидуальных и групповых исследовательских проектов</p>
+                                        </div>
+                                    </div>
+                                    <div class="feature-item">
+                                        <div class="feature-icon">🏆</div>
+                                            <div class="feature-text">
+                                                <h4>Подготовка к олимпиадам</h4>
+                                                <p>Практическая подготовка учащихся к конкурсам и олимпиадам по химии и экологии</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+
+        <!-- Секция для студентов -->
+        <!--<section id="universities" class="audience-section section--universities">
+            <div class="container">
+                <h2>Твоя курсовая и диплом — это не теория, а реальные данные.</h2>
+                <div class="text-content">
+                    <h3>Для студентов предоставляется целый комплекс возможностей:</h3>
+                    <p> </p>
+                    <p>•На практике применять полученные теоритечиские знания</p>
+                    <p>•Ознакомиться с устройством основных компонентов ВЭЖС</p>
+                    <p>•Изучить влияние состава подвижной фазы, режима элюирования, температуры, а также химической природы неподвижной фазы, геометрии колонки на эффективность хроматографического разделения и основные параметры пиков</p>
+                    <p>•Научиться создавать и оптимизировать хроматографические методы</p>
+                    <p>•Попробовать себя в роли разработчика методик</p>
+                    <p>•Освоить современное программное обеспечение</p>
+                    <p>•Обучиться пользовательским операциям по техническому обслуживанию прибора</p>
+                </div>
+
+              
+            </div>
+        </section>-->
+        <section id="universities" class="audience-section section--universities">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Высшее образование</span>
+                    <h2>Профессиональное оборудование для учебных и научных работ</h2>
+                    <p>Подготовка специалистов с опытом работы на современном аналитическом оборудовании</p>
+                </div>
+
+                <div class="content-wrapper">
+                    <div class="text-content">
+                        <div class="usage-cases">
+                            <h3>Применение в учебном процессе:</h3>
+                            <ul class="scientific-list">
+                                <li>Практикумы по аналитической химии и экологическому мониторингу</li>
+                                <li>Курсовые и дипломные работы с реальными исследовательскими задачами</li>
+                                <li>Магистерские диссертации и аспирантские исследования</li>
+                                <li>Междисциплинарные проекты на стыке химии, биологии и экологии</li>
+                                <li>Применение полученных технических знаний</li>
+                                <li>Ознакомление с устройством основных компонентов ВЭЖС</li>
+                                <li>Изучение влияние состава подвижной фазы, режима элюирования, температуры, а также химической природы неподвижной фазы, геометрии колонки на эффективность хроматографического разделения и основные параметры пиков</li>
+                                <li>Создание и оптимизация хроматографических методов</li>
+                                
+
+                            </ul>
+                        </div>
+                        <div class="university-partners">
+                            <h4>Используется в ведущих вузах:</h4>
+                            <div class="partners-grid">
+                                <div class="partner-logo">Первый МГМУ им. И.М. Сеченова</div>
+                                <div class="partner-logo">РНИМУ им. Н.И. Пирогова</div>
+                                <div class="partner-logo">МГУ им. М.В. Ломоносова</div>
+                                <div class="partner-logo">РХТУ им. Д.И. Менделеева</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+                
+
+        <!-- Секция для профессионалов -->
+        <!--<section id="professionals" class="audience-section section--professionals">
+            <div class="container">
+                <h2>Лабораторная точность там, где она нужна.</h2>
+                <div class="text-content">
+                    <h3>Возможность повысить престиж своего учебного заведения, оснастить классы современным оборудованием, производящемся в России, по оптимальной цене, всесторонне подготовить студентов к их будущей профессиональной деятельности при минимальных затратах на техническое обслуживание парка приборов.</h3>
+                    <p> </p>
+                    <p>Несмотря на то, что хроматографы учебные, их функционал предполагает работу не только в изократическом, но и в градиентном режиме, двухволновой спектрофотометрический детектор с переключаемой длиной волны для решения широкого круга задач (в продвинутойверсии), широкий диапазон поддерживаемых температур термостата колонок (комн. – 10) – 99 °С в стандартной конфигурации.</p>
+                    <p> </p>
+                    <p>Прибор выполнен из ПЭЭК, что облегчает знакомство с ним начинающих хроматографистов: учащиеся могут тренироваться прикручивать колонки многократно без расхода фитингов и ферул. Кроме того, инертное исполнение позволяет работать и с биомолекулами (белками, пептидами, олигонуклеотидами, и т.д.)</p>
+                    <p> </p>
+                    <p>Как и все хроматографы из серии «Скороход» учебные ВЭЖХ производятся по полному циклу на собственных мощностях компании Sevko&Co в Подмосковье, не содержат в своем составе дефицитных западных компонентов и предлагают своим пользователям короткие сроки поставки ирасширенный гарантийный период, 2 года.</p> -->
+                <!-- Аналогичная структура, но с другим контентом-->
+                <!-- </div>
+                <div class="docs-container">
+                    
+                    <a href="Аналитическая_справка.pdf" class="doc-card" download>
+                        <div class="doc-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                            </svg>
+                        </div>
+                        <div class="doc-content">
+                            <span class="doc-title">Аналитическая справка</span>
+                            <span class="doc-meta">PDF · 147.7 KB</span>
+                        </div>
+                        <div class="doc-arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section> -->
+        <section id="professionals" class="audience-section section--professionals">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Научные исследования</span>
+                    <h2>Научное оборудование для полевых и лабораторных исследований</h2>
+                    <p>Профессиональный инструмент для решения сложных аналитических задач</p>
+                </div>
+                <div class="content-wrapper">
+                    <div class="text-content">
+                        <div class="research-areas">
+                            <h3>Направления исследований:</h3>
+                            <ul class="scientific-list">
+                                <li>Экологический мониторинг и оценка загрязнений</li>
+                                <li>Почвоведение и агрохимические исследования</li>
+                                <li>Гидрохимический анализ природных и сточных вод</li>
+                                <li>Контроль качества в пищевой и фармацевтической промышленности</li>
+                            </ul>
+                        </div>
+                        <div class="scientific-features">
+                            <h4>Ключевые преимущества для науки:</h4>
+                            <div class="features-grid">
+                                <div class="feature-card">
+                                    <h5>Метрологическое обеспечение</h5>
+                                    <p>Поверка и калибровка по ГОСТ. Полная методическая поддержка</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="professional-cta">
+                    <div class="cta-content">
+                        <h4>Нужна техническая консультация?</h4>
+                        <p>Наши специалисты помогут подобрать решения для ваших исследовательских задач</p>
+                    </div>
+                    <a href="#contact" class="btn btn--primary">Запросить технические спецификации</a>
+                </div> -->
+                <!--<section id="tech-consultation" class="tech-consultation">
+    <div class="container">
+        <div class="section-header">
+            <h2>Техническая консультация</h2>
+            <p>Наши эксперты помогут подобрать решение для ваших исследовательских задач</p>
+        </div>-->
+
+        <!--<form class="consultation-form" id="techConsultForm"> -->
+            <!-- Блок 1: Информация о пользователе -->
+            <!--<div class="form-section">
+                <h4>Контактная информация</h4>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullname">ФИО *</label>
+                        <input type="text" id="fullname" name="fullname" required placeholder="Иванов Алексей Петрович">
+                    </div>
+                    <div class="form-group">
+                        <label for="position">Должность *</label>
+                        <input type="text" id="position" name="position" required placeholder="Старший научный сотрудник, доцент">
+                    </div>
+                    <div class="form-group">
+                        <label for="organization">Организация *</label>
+                        <input type="text" id="organization" name="organization" required placeholder="МГУ им. Ломоносова">
+                    </div>
+                    <div class="form-group">
+                        <label for="department">Кафедра/Лаборатория</label>
+                        <input type="text" id="department" name="department" placeholder="Кафедра аналитической химии">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="a.ivanov@university.ru">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (XXX) XXX-XX-XX">
+                    </div>
+                </div>
+            </div> -->
+
+            <!-- Блок 2: Научная специфика -->
+            <!--<div class="form-section">
+                <h4>Направление исследований</h4>
+                <div class="form-group">
+                    <label>Область применения *</label>
+                    <div class="checkbox-grid">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="field[]" value="ecology"> Экологический мониторинг
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="field[]" value="chemistry"> Аналитическая химия
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="field[]" value="soil"> Почвоведение
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="field[]" value="water"> Гидрохимия
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="field[]" value="education"> Образовательный процесс
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="field[]" value="other"> Другое
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="research_goal">Цель исследования *</label>
+                    <select id="research_goal" name="research_goal" required>
+                        <option value="">-- Выберите цель --</option>
+                        <option value="education">Учебный процесс</option>
+                        <option value="coursework">Курсовая работа</option>
+                        <option value="diploma">Дипломная работа</option>
+                        <option value="phd">Кандидатская диссертация</option>
+                        <option value="postdoc">Постдокторское исследование</option>
+                        <option value="commercial">Коммерческий проект</option>
+                        <option value="monitoring">Мониторинг и контроль</option>
+                    </select>
+                </div>
+            </div> -->
+
+            <!-- Блок 3: Технические требования -->
+            <!--<div class="form-section">
+                <h4>Технические требования</h4>
+                
+                <div class="form-group">
+                    <label for="parameters">Определяемые параметры *</label>
+                    <textarea id="parameters" name="parameters" required rows="3" placeholder="Например: pH, концентрация тяжелых металлов (Pb, Cd, Hg), нитраты, фосфаты..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="sensitivity">Требуемая чувствительность (LOD/LOQ)</label>
+                    <input type="text" id="sensitivity" name="sensitivity" placeholder="Например: 0.1 мг/л для тяжелых металлов">
+                </div>
+
+                <div class="form-group">
+                    <label for="samples">Тип образцов *</label>
+                    <input type="text" id="samples" name="samples" required placeholder="Например: почвенные вытяжки, природные воды, биологические образцы">
+                </div>
+
+                <div class="form-group">
+                    <label for="methodology">Предпочтительная методика</label>
+                    <input type="text" id="methodology" name="methodology" placeholder="Например: ГОСТ, ASTM, ISO">
+                </div>
+            </div>
+        </form> -->
+
+            <!-- Блок 4: Дополнительная информация -->
+            <!--<div class="form-section">
+                <h4>Дополнительная информация</h4>
+                
+                <div class="form-group">
+                    <label for="current_methods">Используемые в настоящее время методы</label>
+                    <textarea id="current_methods" name="current_methods" rows="2" placeholder="Какое оборудование используете сейчас?"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Бюджет проекта</label>
+                    <select id="budget" name="budget">
+                        <option value="">-- Не указано --</option>
+                        <option value="under500">До 500 000 руб.</option>
+                        <option value="500-1000">500 000 - 1 000 000 руб.</option>
+                        <option value="1000-2000">1 - 2 млн руб.</option>
+                        <option value="over2000">Свыше 2 млн руб.</option>
+                        <option value="grant">Грантовое финансирование</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="timeline">Сроки реализации проекта</label>
+                    <input type="text" id="timeline" name="timeline" placeholder="Например: 6 месяцев, 2024 год">
+                </div>
+
+                <div class="form-group">
+                    <label for="questions">Ваши вопросы и требования</label>
+                    <textarea id="questions" name="questions" rows="4" placeholder="Опишите ваши конкретные задачи и ожидания от оборудования..."></textarea>
+                </div>
+            </div>
+
+            <div class="form-submit">
+                <button type="submit" class="btn btn--primary btn--large">
+                    Получить техническое предложение
+                </button>
+                <p class="form-note">
+                    Наши специалисты свяжутся с вами в течение 24 часов для детального обсуждения ваших задач
+                </p>
+            </div>
+        
+    </div>-->
+    <section id="tech-consultation" class="tech-consultation">
+    <div class="container">
+        <div class="consultation-header">
+            <span class="section-badge">Экспертная поддержка</span>
+            <h2>Техническая консультация</h2>
+            <p>Наши специалисты с научной степенью помогут подобрать оптимальное решение для ваших исследовательских задач</p>
+        </div>
+
+        <div class="consultation-wrapper">
+            <div class="consultation-info">
+                <div class="info-card">
+                    <div class="info-icon">🔬</div>
+                    <h4>Что включено в консультацию:</h4>
+                    <ul>
+                        <li>Подбор методик измерения</li>
+                        <li>Расчет стоимости решения</li>
+                        <li>Технические спецификации</li>
+                        <li>Примеры внедрений</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon">⏱</div>
+                    <h4>Сроки ответа:</h4>
+                    <ul>
+                        <li>Первичный ответ - в течение 24 часов</li>
+                        <li>Техническое предложение - 1-2 рабочих дня</li>
+                        <li>Срочные запросы - по договоренности</li>
+                    </ul>
+                </div>
+
+                <div class="expert-card">
+                    <h4>Ваш консультант:</h4>
+                    <div class="expert-profile">
+                        <div class="expert-avatar">ДИ</div>
+                        <div class="expert-details">
+                            <strong>Дмитрий Иванов</strong>
+                            <span>К.х.н., ведущий специалист</span>
+                            <span>Опыт работы: 12 лет</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="consultation-form" id="techConsultForm">
+                <div class="form-step active" data-step="1">
+                    <h4>Основная информация</h4>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="fullname">ФИО *</label>
+                            <input type="text" id="fullname" name="fullname" required class="input-field">
+                        </div>
+                        <div class="form-group">
+                            <label for="position">Должность *</label>
+                            <input type="text" id="position" name="position" required class="input-field">
+                        </div>
+                        <div class="form-group">
+                            <label for="organization">Организация *</label>
+                            <input type="text" id="organization" name="organization" required class="input-field">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required class="input-field">
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-next">Далее →</button>
+                </div>
+
+                <div class="form-step" data-step="2">
+                    <h4>Направление исследований</h4>
+                    <div class="form-group">
+                        <label>Область применения *</label>
+                        <div class="tags-grid">
+                            <label class="tag-checkbox">
+                                <input type="checkbox" name="field[]" value="ecology">
+                                <span class="tag-label">Экология</span>
+                            </label>
+                            <label class="tag-checkbox">
+                                <input type="checkbox" name="field[]" value="chemistry">
+                                <span class="tag-label">Химия</span>
+                            </label>
+                            <label class="tag-checkbox">
+                                <input type="checkbox" name="field[]" value="education">
+                                <span class="tag-label">Образование</span>
+                            </label>
+                            <label class="tag-checkbox">
+                                <input type="checkbox" name="field[]" value="pharma">
+                                <span class="tag-label">Фармацевтика</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="research_goal">Цель исследования *</label>
+                        <select id="research_goal" name="research_goal" required class="select-field">
+                            <option value="">Выберите цель</option>
+                            <option value="education">Учебный процесс</option>
+                            <option value="research">Научное исследование</option>
+                            <option value="commercial">Коммерческий проект</option>
+                            <option value="monitoring">Мониторинг</option>
+                        </select>
+                    </div>
+
+                    <div class="form-nav">
+                        <button type="button" class="btn btn-prev">← Назад</button>
+                        <button type="button" class="btn btn-next">Далее →</button>
+                    </div>
+                </div>
+
+                <div class="form-step" data-step="3">
+                    <h4>Технические требования</h4>
+                    
+                    <div class="form-group">
+                        <label for="parameters">Определяемые параметры *</label>
+                        <textarea id="parameters" name="parameters" required rows="3" 
+                                  placeholder="Например: pH, концентрация тяжелых металлов, нитраты..."
+                                  class="textarea-field"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="samples">Тип образцов</label>
+                        <input type="text" id="samples" name="samples" 
+                               placeholder="Почва, вода, биологические образцы..." class="input-field">
+                    </div>
+
+                    <div class="form-nav">
+                        <button type="button" class="btn btn-prev">← Назад</button>
+                        <button type="submit" class="btn btn-primary">Отправить запрос</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<div class="consultation-info">
+    <div class="info-card">
+        <h4>Что вы получите:</h4>
+        <ul>
+            <li>Техническое предложение с рекомендациями</li>
+            <li>Расчет стоимости решения</li>
+            <li>Примеры аналогичных внедрений</li>
+            <li>Консультацию по методикам измерений</li>
+        </ul>
+    </div>
+    
+    <div class="info-card">
+        <h4>Наши эксперты:</h4>
+        <ul>
+            <li>Кандидаты и доктора наук</li>
+            <li>Опыт работы от 10 лет</li>
+            <li>Авторы научных публикаций</li>
+            <li>Сертифицированные специалисты</li>
+        </ul>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <!-- Секция с техническими характеристиками (Таблица) -->
+        <section id="specs1" class="specs">
+            <div class="container">
+                <h2>Технические характеристики</h2>
+                <table class="specs-table">
+                    <tr>
+                        <th>Параметр</th>
+                        <th>Стандартная</th>
+                        <th>Продвинутая</th>
+                    </tr>
+                    <tr>
+                        <td>Исполнение</td>
+                        <td>Моноблок</td>
+                        <td>Моноблок</td>
+                    </tr>
+                    <tr>
+                        <td>Максимальное рабочее давление, МПа</td>
+                        <td>35</td>
+                        <td>35</td>
+                    </tr>
+                    <tr>
+                        <td>Насос</td>
+                        <td>Последовательный плунжерный</td>
+                        <td>Последовательный плунжерный</td>
+                    </tr>
+                    <tr>
+                        <td>Диапазон скорости потока, мл/мин</td>
+                        <td>0,01 - 10</td>
+                        <td>0,01 - 10</td>
+                    </tr>
+                    <tr>
+                        <td>Автоматическая промывка плужерного пространства</td>
+                        <td>Есть</td>
+                        <td>Есть</td>
+                    </tr>
+                    <tr>
+                        <td>Режимы элюирования</td>
+                        <td>Изократический</td>
+                        <td>Градиентный на сторне низкого давления по 2-м компонентам</td>
+                    </tr>
+                    <tr>
+                        <td>Вводы пробы</td>
+                        <td>Полуавтоматический кран</td>
+                        <td>Полуавтоматический кран</td>
+                    </tr>
+                    <tr>
+                        <td>Термостат колонок</td>
+                        <td>4 колонки х 300 мм</td>
+                        <td>4 колонки х 300 мм</td>
+                    </tr>
+                    <tr>
+                        <td>Диапазон поддерживаемых температур, °С</td>
+                        <td>(комн. – 10) - 99</td>
+                        <td>(комн. – 10) - 99</td>
+                    </tr>
+                    <tr>
+                        <td>Детектор</td>
+                        <td>Спектрофотометрический</td>
+                        <td>Спектрофотометрический</td>
+                    </tr>
+                    <tr>
+                        <td>Диапазон длин волн, нм</td>
+                        <td>Фиксированные, 275 и 310</td>
+                        <td>Переключаемые, 2 длины волны из диапазона</td>
+                    </tr>
+                    <tr>
+                        <td>Источники излучения</td>
+                        <td>Светодиоды</td>
+                        <td>D2 и W лампы</td>
+                    </tr>
+                    <tr>
+                        <td>Габариты (ДхШхВ), мм</td>
+                        <td>460х260х160</td>
+                        <td>460х260х320</td>
+                    </tr>
+                    <tr>
+                        <td>В комплекте</td>
+                        <td>
+                            <p>•   Держатель для бутылей</p>
+                            <p>•   Бутыль для подвижной фазы – 1 или 2 шт.</p>
+                            <p>•   Колонка C18, 250 x 4.6 мм, 5 мкм</p>
+                            <p>•   Программное обеспечение «Мультихром»</p>
+                            <p>•   Инструктаж по работе с прибором и ПО</p>
+                        </td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Гарантия</td>
+                        <td>2 года</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Сроки поставки</td>
+                        <td>Не более 60 календарных дней</td>
+                        <td></td>
+                    </tr>
+
+
+
+                    <!-- И так далее -->
+</table>
+            </div>
+            <div class="docs-container">
+                    
+                    <a href="Аналитическая_справка.pdf" class="doc-card" download>
+                        <div class="doc-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                            </svg>
+                        </div>
+                        <div class="doc-content">
+                            <span class="doc-title">Аналитическая справка</span>
+                            <span class="doc-meta">PDF · 147.7 KB</span>
+                        </div>
+                        <div class="doc-arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+
+        </section>
+
+
+        <!-- Секция с призывом к действию (CTA) -->
+        <section class="cta">
+            <div class="container">
+                <h2>Готовы начать работать с реальной наукой?</h2>
+                <a href="#contacts" class="btn btn--large">Связаться с нами</a>
+            </div>
+        </section>
+
+        <!-- Секция с контактами -->
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <h2>Контакты</h2>
+                <p>Email: info@sciencedevice.ru</p>
+                <p>Телефон: +7 (XXX) XXX-XX-XX</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2023 ScienceDevice. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Подключаем JS для плавной прокрутки -->
+    <script src="script.js"></script>
+</body>
+</html>
